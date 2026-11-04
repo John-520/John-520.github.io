@@ -221,6 +221,10 @@ Ma Zengqiang, Li Xin, Liu Suyan, Ge Yongjie, and <b>Lu Feiyu</b>,<br />
 2019年 硕士研究生一等学业奖学金<br />
 
 
+期刊编委	
+======
+铁道技术标准（中英文）
+
 
 学术兼职	
 ======
